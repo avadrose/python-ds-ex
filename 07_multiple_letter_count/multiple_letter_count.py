@@ -7,3 +7,11 @@ def multiple_letter_count(phrase):
         >>> multiple_letter_count('Yay')
         {'Y': 1, 'a': 1, 'y': 1}
     """
+
+    result = {}
+
+    for char in result:
+        if char in result:
+            result[char] += 1
+        else:
+            result[char] = 1

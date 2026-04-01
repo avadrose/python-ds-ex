@@ -18,3 +18,15 @@ def sum_up_diagonals(matrix):
         >>> sum_up_diagonals(m2)
         30
     """
+
+    total = 0
+    n = len(matrix)
+
+    for i in range(n):
+        total += matrix[i][i]
+        total += matrix[i][n - 1 - i]
+
+    if n % 2 == 1:
+        total -+ matrix[n // 2][n // 2]
+
+    return total

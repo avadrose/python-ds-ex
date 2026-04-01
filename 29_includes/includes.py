@@ -30,3 +30,17 @@ def includes(collection, sought, start=None):
         >>> includes({"apple": "red", "berry": "blue"}, "blue")
         True
     """
+
+    # Handle dictionaries (check values)
+    if isinstance(collection, dict):
+        return sought in collection.values()
+
+    # Handle sets (no order, ignore start)
+    if isinstance(collection, set):
+        return sought in collection
+
+    # Handle lists, tuples, strings
+    if start is not None:
+        return sought in collection[start:]
+
+    return sought in collection

@@ -29,3 +29,11 @@ def is_odd_string(word):
     """
 
     # Hint: you may find the ord() function useful here
+
+    total = 0
+
+    for char in word.lower():
+        total += ord(char) - ord('a') + 1
+
+    return total % 2 == 1
+
